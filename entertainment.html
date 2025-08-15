@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Focus.</title>
+    <style>
+      /* --- Base Styles --- */
+      :root {
+        --yt-background: #121212;
+        --yt-text: #ffffff;
+        --yt-red: #ff0000;
+        --yt-subtle-text: #aaaaaa;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: "Overpass", "Inter", -apple-system, BlinkMacSystemFont,
+          "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: var(--yt-background);
+        color: var(--yt-text);
+        overflow: hidden; /* Prevents scrollbars */
+      }
+
+      /* --- Main Container --- */
+      .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        padding: 2rem;
+        box-sizing: border-box;
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      /* --- Icon Styling --- */
+      .icon {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 2rem;
+      }
+
+      .icon svg {
+        width: 100%;
+        height: 100%;
+        fill: var(--yt-subtle-text);
+        transition: transform 0.3s ease;
+      }
+
+      .container:hover .icon svg {
+        transform: scale(1.05);
+        fill: var(--yt-red);
+      }
+
+      /* --- Text Content Styling --- */
+      h1 {
+        font-size: clamp(2rem, 5vw, 2.5rem); /* Responsive font size */
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+        letter-spacing: -0.5px;
+      }
+
+      p {
+        font-size: clamp(1.25rem, 3vw, 1.25rem); /* Responsive font size */
+        color: var(--yt-subtle-text);
+        max-width: 500px;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      /* --- Simple Fade-in Animation --- */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- A simple SVG icon representing a "broken" or "blocked" play button -->
+      <div class="icon">
+        <svg
+          width="800px"
+          height="800px"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M2.20164 18.4695L10.1643 4.00506C10.9021 2.66498 13.0979 2.66498 13.8357 4.00506L21.7984 18.4695C22.4443 19.6428 21.4598 21 19.9627 21H4.0373C2.54022 21 1.55571 19.6428 2.20164 18.4695Z"
+            stroke="#000000"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M12 9V13"
+            stroke="#000000"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M12 17.0195V17"
+            stroke="#000000"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+
+      <h1>Do you really want to?</h1>
+      <p>
+        You blocked this for a reason. Your time is more valuable elsewhere.
+      </p>
+    </div>
+
+    <!-- No JavaScript needed for this simple page -->
+  </body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus.</title>
+    <style>
+      /* --- Base Styles --- */
+      :root {
+        --bg-color: #1a1a1a;
+        --text-color: #e0e0e0;
+        --accent-color: #ff0000; /* A calming teal */
+        --subtle-text-color: #888888;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Helvetica, Arial, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        overflow: hidden; /* Prevents scrollbars */
+      }
+
+      /* --- Main Container --- */
+      .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        padding: 2rem;
+        box-sizing: border-box;
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      /* --- Icon Styling --- */
+      .icon {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 2rem;
+      }
+
+      .icon svg {
+        width: 100%;
+        height: 100%;
+        /* stroke: var(--subtle-text-color); */
+        transition: transform 0.3s ease, stroke 0.3s ease;
+      }
+
+      .container:hover .icon svg {
+        transform: scale(1.05) rotate(15deg);
+        fill: #f00;
+        /* stroke: var(--accent-color); */
+      }
+
+      /* --- Text Content Styling --- */
+      h1 {
+        font-size: clamp(1.75rem, 5vw, 2.5rem); /* Responsive font size */
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+        letter-spacing: -0.5px;
+      }
+
+      p {
+        font-size: clamp(1rem, 3vw, 1.25rem); /* Responsive font size */
+        color: var(--subtle-text-color);
+        max-width: 500px;
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      /* --- Simple Fade-in Animation --- */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- A simple SVG icon representing a compass for redirection and focus -->
+      <div class="icon">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 6.35 6.35"
+          id="time"
+        >
+          <path
+            fill-rule="evenodd"
+            fill="#fff"
+            d="M12.004.998C5.94.998.996 5.935.996 11.998s4.945 11.006 11.008 11.006c6.063 0 10.998-4.943 10.998-11.006 0-6.063-4.935-11-10.998-11zm0 2a8.983 8.983 0 0 1 8.998 9 8.988 8.988 0 0 1-8.998 9.006 8.997 8.997 0 0 1-9.008-9.006c0-4.982 4.026-9 9.008-9zm-.016 1.986a1 1 0 0 0-.99 1.02v5.994a1 1 0 0 0 .297.707l4 4.002a1 1 0 1 0 1.41-1.418L13 11.584v-5.58a1 1 0 0 0-1.012-1.02z"
+            color="#fff"
+            font-family="sans-serif"
+            font-weight="400"
+            overflow="visible"
+            paint-order="stroke fill markers"
+            style="
+              line-height: normal;
+              font-variant-ligatures: normal;
+              font-variant-position: normal;
+              font-variant-caps: normal;
+              font-variant-numeric: normal;
+              font-variant-alternates: normal;
+              font-feature-settings: normal;
+              text-indent: 0;
+              text-align: start;
+              text-decoration-line: none;
+              text-decoration-style: solid;
+              text-decoration-color: #fff;
+              text-transform: none;
+              text-orientation: mixed;
+              shape-padding: 0;
+              isolation: auto;
+              mix-blend-mode: normal;
+            "
+            transform="scale(.26458)"
+          ></path>
+        </svg>
+      </div>
+
+      <h1>Is this where you meant to be?</h1>
+      <p>You set this boundary for a reason. Reclaim your focus.</p>
+    </div>
+
+    <!-- No JavaScript needed for this simple page -->
+  </body>
+</html>

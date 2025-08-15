@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Focus.</title>
+    <style>
+      /* --- Base Styles --- */
+      :root {
+        --book-bg: #f3f0e9; /* Old paper color */
+        --book-text: #3a3a3a;
+        --book-accent: #8b4513; /* SaddleBrown */
+        --book-subtle-text: #5a5a5a;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        font-family: "Literata", "Georgia", "Times New Roman", serif;
+        background-color: var(--book-bg);
+        color: var(--book-text);
+        overflow: hidden; /* Prevents scrollbars */
+      }
+
+      /* --- Main Container --- */
+      .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 100%;
+        padding: 2rem;
+        box-sizing: border-box;
+        animation: fadeIn 1s ease-in-out;
+      }
+
+      /* --- Icon Styling --- */
+      .icon {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 2rem;
+      }
+
+      .icon svg {
+        width: 100%;
+        height: 100%;
+        fill: var(--book-subtle-text);
+        transition: transform 0.3s ease, fill 0.3s ease;
+      }
+
+      .container:hover .icon svg {
+        transform: scale(1.05);
+        fill: var(--book-accent);
+      }
+
+      /* --- Text Content Styling --- */
+      h1 {
+        font-size: clamp(2rem, 5vw, 2.5rem); /* Responsive font size */
+        font-weight: 600;
+        margin: 0 0 0.5rem 0;
+        letter-spacing: -0.5px;
+      }
+
+      p {
+        font-size: clamp(1.25rem, 3vw, 1.25rem); /* Responsive font size */
+        color: var(--book-subtle-text);
+        max-width: 500px;
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      /* --- Simple Fade-in Animation --- */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- A simple SVG icon representing a closed book -->
+      <div class="icon">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+        >
+          <path
+            d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h2v16H6V4zm12 16H10V4h8v16z"
+          />
+          <line
+            x1="4"
+            y1="20"
+            x2="20"
+            y2="4"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+          />
+        </svg>
+      </div>
+
+      <h1>The book isn't going anywhere.</h1>
+      <p>
+        You blocked this to focus on your own story. Get back to writing it.
+      </p>
+    </div>
+
+    <!-- No JavaScript needed for this simple page -->
+  </body>
+</html>
